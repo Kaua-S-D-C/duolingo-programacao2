@@ -1,0 +1,99 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #121212;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: white;
+}
+
+.container {
+    width: 90%;
+    max-width: 380px;
+    text-align: center;
+}
+
+h1 {
+    color: #00e676;
+    margin-bottom: 20px;
+}
+
+form {
+    text-align: left;
+}
+
+label {
+    font-size: 14px;
+}
+
+.input-box {
+    background: #333;
+    border-radius: 25px;
+    padding: 12px;
+    margin: 8px 0 16px 0;
+}
+
+.input-box input {
+    width: 100%;
+    border: none;
+    background: transparent;
+    outline: none;
+    color: white;
+    font-size: 15px;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #444;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.divider div {
+    flex: 1;
+    height: 1px;
+    background: #444;
+}
+
+.divider p {
+    margin: 0 10px;
+}
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social img {
+    width: 35px;
+    height: 35px;
+}
+
+.login-link {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.login-link a {
+    color: #00e676;
+    text-decoration: none;
+}
+
+@media (max-width: 400px) {
+    .container {
+        max-width: 320px;
+    }
+}

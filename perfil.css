@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    background: #0f0f0f;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 230px;
+    background: #111;
+    padding: 20px;
+}
+
+.logo {
+    color: #3fffac;
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    padding: 12px 0;
+    opacity: .7;
+    cursor: pointer;
+}
+
+.sidebar .active,
+.sidebar li:hover {
+    opacity: 1;
+}
+
+.content {
+    flex: 1;
+    padding: 40px;
+}
+
+.profile {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.avatar {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #222;
+    margin: 0 auto 10px;
+}
+
+.lessons {
+    margin-top: 5px;
+    display: block;
+    opacity: .7;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #191919;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.xp {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+@media (max-width: 700px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        text-align: center;
+    }
+
+    .sidebar ul {
+        display: flex;
+        justify-content: space-around;
+    }
+}
